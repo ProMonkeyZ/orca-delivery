@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "id": "drama-delivery",
+  "name": "Drama Delivery",
+  "version": "0.1.0",
+  "description": "本地需求、工作区、验收与磁盘概览",
+  "engines": {
+    "orca": ">=1.4.316"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "drama-delivery",
+        "title": "Drama Delivery",
+        "icon": "blocks",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "workspace:write"
+    }
+  ]
+}
